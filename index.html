@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soralipx - Sistemas e Projetos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="container topbar-content">
+            <div class="logo">
+                <span class="logo-mark">S</span>
+                <span class="logo-text">Soralipx</span>
+            </div>
+            <nav class="nav">
+                <a href="#sobre">Sobre</a>
+                <a href="#projetos">Sistemas</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO / INÍCIO -->
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Soralipx</h1>
+                    <p class="hero-subtitle">
+                        Sistemas próprios desenvolvidos por hobby, com foco em soluções enxutas, funcionais e voltadas ao dia a dia.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projetos" class="btn primary">Ver sistemas</a>
+                        <a href="#contato" class="btn ghost">Entrar em contato</a>
+                    </div>
+                </div>
+                <div class="hero-card">
+                    <h2>Portfólio em construção</h2>
+                    <p>
+                        Em breve esta página trará uma lista completa de sistemas, com descrição, imagem da tela inicial
+                        e link direto para download pelo GitHub.
+                    </p>
+                    <ul class="hero-list">
+                        <li>✔ Nome do sistema</li>
+                        <li>✔ Descrição objetiva</li>
+                        <li>✔ Link direto no GitHub</li>
+                        <li>✔ Imagem da tela inicial</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE -->
+        <section id="sobre" class="section">
+            <div class="container">
+                <h2 class="section-title">Sobre</h2>
+                <p class="section-text">
+                    Este espaço reúne sistemas próprios criados por hobby, com foco em automação de rotinas,
+                    cálculo de indicadores e apoio à tomada de decisão, especialmente em contextos como saúde pública
+                    e gestão de informações. A ideia é manter soluções simples, objetivas e fáceis de usar,
+                    evoluindo conforme a necessidade real do dia a dia.
+                </p>
+            </div>
+        </section>
+
+        <!-- SISTEMAS -->
+        <section id="projetos" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Sistemas</h2>
+                    <p class="section-text">
+                        Em breve você encontrará aqui cartões individuais para cada sistema, com nome, descrição,
+                        print da tela inicial e link direto para o repositório no GitHub.
+                    </p>
+                </div>
+
+                <!-- GRID DE CARDS (exemplos vazios por enquanto) -->
+                <div class="cards-grid">
+                    <!-- Exemplo de card de sistema – você poderá duplicar e editar quando tiver os projetos -->
+                    <article class="card placeholder">
+                        <div class="card-badge">Em breve</div>
+                        <div class="card-body">
+                            <h3 class="card-title">Nome do sistema</h3>
+                            <p class="card-text">
+                                Aqui virá uma descrição curta do que o sistema faz, qual problema resolve
+                                e para qual tipo de usuário foi pensado.
+                            </p>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-note">Aguardando publicação do projeto no GitHub</span>
+                        </div>
+                    </article>
+
+                    <article class="card placeholder">
+                        <div class="card-badge">Em breve</div>
+                        <div class="card-body">
+                            <h3 class="card-title">Nome do sistema</h3>
+                            <p class="card-text">
+                                Assim que os sistemas forem disponibilizados, este card será substituído por
+                                um projeto real, com link de download e imagem da tela inicial.
+                            </p>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-note">Portfólio em construção</span>
+                        </div>
+                    </article>
+
+                    <article class="card placeholder">
+                        <div class="card-badge">Em breve</div>
+                        <div class="card-body">
+                            <h3 class="card-title">Nome do sistema</h3>
+                            <p class="card-text">
+                                Os futuros cards também terão um botão para acessar o repositório no GitHub
+                                com mais detalhes técnicos, documentação e histórico de versões.
+                            </p>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-note">Integração com GitHub planejada</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato" class="section">
+            <div class="container">
+                <h2 class="section-title">Contato</h2>
+                <p class="section-text">
+                    Para dúvidas, sugestões ou interesse em conhecer melhor os sistemas desenvolvidos, entre em contato por e-mail:
+                </p>
+                <div class="contact-card">
+                    <span class="contact-label">E-mail</span>
+                    <a class="contact-value" href="mailto:erinaldojunior10@gmail.com">
+                        erinaldojunior10@gmail.com
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <span>© <span id="year"></span> Soralipx. Todos os direitos reservados.</span>
+        </div>
+    </footer>
+
+    <script>
+        // Atualiza automaticamente o ano no rodapé
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
